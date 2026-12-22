@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--Besiege machine save file.-->
-<Machine version="1" bsgVersion="1.3" name="yaga_zone9_rev2">
+<Machine version="1" bsgVersion="1.4" name="yaga_zone9_rev2">
     <!--The machine's position and rotation.-->
     <Global>
         <Position x="0" y="0.9618307" z="0" />
@@ -18,7 +18,9 @@
                 <Rotation x="0" y="0" z="0" w="1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="15" guid="ccf843de-21aa-4601-90be-80fe963c9433">
             <Transform>
@@ -50,7 +52,9 @@
                 <Rotation x="-0.7071077" y="0" z="0" w="0.7071059" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="2" guid="53932b4f-dbd3-43f7-ba15-45880707a98a">
             <Transform>

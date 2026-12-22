@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Besiege machine save file.-->
+<Machine version="1" bsgVersion="1.4" name="yaga_zone3_rev1">
+    <!--The machine's position and rotation.-->
+    <Global>
+        <Position x="0" y="0.518" z="0" />
+        <Rotation x="0" y="0" z="0" w="1" />
+    </Global>
+    <!--The machine's additional data or modded data.-->
+    <Data>
+        <StringArray key="requiredMods" />
+    </Data>
+    <!--The machine's blocks.-->
+    <Blocks>
+        <Block id="0" guid="51518a41-d63e-40c9-931c-827c7290f3fb">
+            <Transform>
+                <Position x="0" y="0" z="0" />
+                <Rotation x="0" y="0" z="0" w="1" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">1</Integer>
+            </Data>
+        </Block>
+        <Block id="11" guid="589985c6-f6b3-4d04-8f80-ff6c18e7564b">
+            <Transform>
+                <Position x="0" y="0.5" z="0" />
+                <Rotation x="-0.7071068" y="1.236345E-07" z="1.236345E-07" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">1</Integer>
+                <StringArray key="bmt-shoot">C</StringArray>
+                <Integer key="bmt-Ammunition">0</Integer>
+                <Single key="bmt-strength">1</Single>
+                <Single key="bmt-projectile">1</Single>
+            </Data>
+        </Block>
+    </Blocks>
+</Machine>

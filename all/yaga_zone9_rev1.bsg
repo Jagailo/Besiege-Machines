@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--Besiege machine save file.-->
-<Machine version="1" bsgVersion="1.3" name="yaga_zone9_rev1">
+<Machine version="1" bsgVersion="1.4" name="yaga_zone9_rev1">
     <!--The machine's position and rotation.-->
     <Global>
         <Position x="0" y="1.378923" z="0" />
@@ -18,7 +18,9 @@
                 <Rotation x="0" y="0" z="0" w="1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="1" guid="b36dd05d-c865-4207-ae8b-cbb811bb65fe">
             <Transform>
@@ -276,7 +278,7 @@
                 </Vector3>
                 <Vector3 key="end-position">
                     <X>2.000001</X>
-                    <Y>4.000007</Y>
+                    <Y>4.000009</Y>
                     <Z>-4.768372E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -305,7 +307,7 @@
                 </Vector3>
                 <Vector3 key="end-position">
                     <X>-2.000001</X>
-                    <Y>4.000007</Y>
+                    <Y>4.000009</Y>
                     <Z>-4.768372E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -344,7 +346,7 @@
                 </Vector3>
                 <Vector3 key="end-rotation">
                     <X>90</X>
-                    <Y>-1.821235E-06</Y>
+                    <Y>-1.821236E-06</Y>
                     <Z>0</Z>
                 </Vector3>
             </Data>
@@ -362,8 +364,8 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-9.536759E-07</X>
-                    <Y>-8.000013</Y>
+                    <X>-9.536764E-07</X>
+                    <Y>-8.000017</Y>
                     <Z>9.536743E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -420,8 +422,8 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>9.536759E-07</X>
-                    <Y>8.000013</Y>
+                    <X>9.536764E-07</X>
+                    <Y>8.000017</Y>
                     <Z>-9.536743E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -450,7 +452,7 @@
                 </Vector3>
                 <Vector3 key="end-position">
                     <X>2.000001</X>
-                    <Y>-4.000007</Y>
+                    <Y>-4.000009</Y>
                     <Z>4.768372E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -479,7 +481,7 @@
                 </Vector3>
                 <Vector3 key="end-position">
                     <X>-2.000001</X>
-                    <Y>-4.000007</Y>
+                    <Y>-4.000009</Y>
                     <Z>4.768372E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -551,6 +553,7 @@
                     <Single>40</Single>
                     <Single>40</Single>
                 </SingleArray>
+                <Integer key="bmt-version">0</Integer>
                 <Boolean key="flipped">False</Boolean>
             </Data>
         </Block>
@@ -571,6 +574,7 @@
                     <Single>40</Single>
                     <Single>40</Single>
                 </SingleArray>
+                <Integer key="bmt-version">0</Integer>
                 <Boolean key="flipped">False</Boolean>
             </Data>
         </Block>
@@ -820,7 +824,9 @@
                 <Rotation x="-0.7071077" y="-3.090866E-08" z="3.090857E-08" w="0.7071059" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="15" guid="9053f865-cb8d-4076-8f29-667b2be61c15">
             <Transform>
@@ -864,9 +870,9 @@
                     <Z>-3.415094E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>2.694636E-13</X>
+                    <X>1.255281E-13</X>
                     <Y>270</Y>
-                    <Z>2.694636E-13</Z>
+                    <Z>7.0127E-13</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -924,7 +930,7 @@
                 <Vector3 key="end-rotation">
                     <X>-5.008959E-06</X>
                     <Y>90</Y>
-                    <Z>-6.83019E-06</Z>
+                    <Z>-6.830189E-06</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -946,14 +952,14 @@
                     <Z>2.861023E-06</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
-                    <X>-5.00896E-06</X>
+                    <X>-5.008961E-06</X>
                     <Y>90</Y>
                     <Z>3.415094E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>4.807401E-13</X>
+                    <X>5.519914E-13</X>
                     <Y>90</Y>
-                    <Z>9.500173E-14</Z>
+                    <Z>2.375047E-14</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -1069,7 +1075,7 @@
                 <Vector3 key="end-rotation">
                     <X>3.415093E-06</X>
                     <Y>2.049057E-05</Y>
-                    <Z>5.008961E-06</Z>
+                    <Z>5.008962E-06</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -1156,7 +1162,7 @@
                 <Vector3 key="end-rotation">
                     <X>-2.049057E-05</X>
                     <Y>180</Y>
-                    <Z>-5.008963E-06</Z>
+                    <Z>-5.008965E-06</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -1173,7 +1179,7 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>8.526513E-14</X>
+                    <X>1.421085E-13</X>
                     <Y>-1</Y>
                     <Z>-1.192093E-07</Z>
                 </Vector3>
@@ -1184,7 +1190,7 @@
                 </Vector3>
                 <Vector3 key="end-rotation">
                     <X>270</X>
-                    <Y>-1.593868E-06</Y>
+                    <Y>-1.59387E-06</Y>
                     <Z>0</Z>
                 </Vector3>
             </Data>
@@ -1207,14 +1213,14 @@
                     <Z>1.500002</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
-                    <X>5.00896E-06</X>
+                    <X>5.008961E-06</X>
                     <Y>270</Y>
                     <Z>-3.415092E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
                     <X>-2.049057E-05</X>
                     <Y>180</Y>
-                    <Z>-5.008957E-06</Z>
+                    <Z>-5.008958E-06</Z>
                 </Vector3>
             </Data>
         </Block>
@@ -1231,8 +1237,8 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-7.00001</X>
-                    <Y>4.172331E-07</Y>
+                    <X>-7.000014</X>
+                    <Y>4.172333E-07</Y>
                     <Z>9.536743E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -1260,7 +1266,7 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-2.131628E-14</X>
+                    <X>-2.842171E-14</X>
                     <Y>-0.9999986</Y>
                     <Z>2.6226E-06</Z>
                 </Vector3>
@@ -1289,17 +1295,17 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-7.00001</X>
-                    <Y>-4.172331E-07</Y>
+                    <X>-7.000014</X>
+                    <Y>-4.172333E-07</Y>
                     <Z>-9.536743E-07</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
-                    <X>-5.008957E-06</X>
+                    <X>-5.008958E-06</X>
                     <Y>90</Y>
                     <Z>-3.415093E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>-5.008957E-06</X>
+                    <X>-5.008958E-06</X>
                     <Y>90</Y>
                     <Z>-3.415093E-06</Z>
                 </Vector3>
@@ -1321,17 +1327,17 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-9.000009</X>
+                    <X>-9.000012</X>
                     <Y>5.000002</Y>
                     <Z>2</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
-                    <X>-5.008957E-06</X>
+                    <X>-5.008958E-06</X>
                     <Y>90</Y>
                     <Z>-3.415093E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>-5.00896E-06</X>
+                    <X>-5.008961E-06</X>
                     <Y>90.00001</Y>
                     <Z>3.415094E-06</Z>
                 </Vector3>
@@ -1353,9 +1359,9 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>9.000009</X>
+                    <X>9.00001</X>
                     <Y>5.000002</Y>
-                    <Z>2.000004</Z>
+                    <Z>2.000006</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
                     <X>5.008957E-06</X>
@@ -1363,9 +1369,9 @@
                     <Z>3.415093E-06</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>5.008956E-06</X>
+                    <X>5.008957E-06</X>
                     <Y>270</Y>
-                    <Z>-3.415096E-06</Z>
+                    <Z>-3.415097E-06</Z>
                 </Vector3>
             </Data>
         </Block>
