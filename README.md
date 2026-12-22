@@ -6,8 +6,8 @@ Machines for completing all zones of the game **Besiege** - a vanilla playthroug
 
 ## Repository structure
 
-* `All` - all machines in one folder; `All/Thumbnails` holds their preview images.
-* `Ipsilon`, `Tolbrynd`, `Valfross`, `Krolmar`, `Autilis` - the same machines grouped by game region and sorted into zone folders (`Zone 1`, `Zone 2`, ...).
+* [All](All) - all machines in one folder; [All/Thumbnails](All/Thumbnails) holds their preview images.
+* [Ipsilon](Ipsilon), [Tolbrynd](Tolbrynd), [Valfross](Valfross), [Krolmar](Krolmar), [Autilis](Autilis) - the same machines grouped by game region and sorted into zone folders (`Zone 1`, `Zone 2`, ...).
 * `History of machines changes.txt` - what has changed between revisions of a region's machines.
 * `Machine information.txt` - important notes on how to control a machine (only for machines that need them).
 * `How to use.txt` - installation instructions (the same as in the section below).
