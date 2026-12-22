@@ -8,27 +8,22 @@ zone 2:
         [Eng]: Compact design. Removed all unnecessary.
         [Rus]: Компактный дизайн. Убрано всё лишнее.
 
-zone 3:
+zone 4:
     rev 1 -> rev 2
         [Eng]: Compact form of the machine. Controllability of the machine is improved.
         [Rus]: Компактный вид машины, управляемость улучшена.
 
-zone 5:
+zone 6:
     rev 1 -> rev 2
         [Eng]: Completely redesigned machine, but because of the principle (now it is not a swastika). Improved machine protection.
         [Rus]: Полностью переделана машина, но потому же принципу (теперь это не свастика). Улучшена защита машины.
-
-zone 7:
-    rev 1 -> rev 2
-        [Eng]: Compact design. Removed all unnecessary.
-        [Rus]: Компактный дизайн. Убрано всё лишнее.
 
 zone 8:
     rev 1 -> rev 2
         [Eng]: Compact design. Removed all unnecessary.
         [Rus]: Компактный дизайн. Убрано всё лишнее.
 
-zone 10:
+zone 9:
     rev 1 -> rev 2
         [Eng]: Compact design. Removed all unnecessary.
         [Rus]: Компактный дизайн. Убрано всё лишнее.
@@ -38,12 +33,17 @@ zone 11:
         [Eng]: Compact design. Removed all unnecessary.
         [Rus]: Компактный дизайн. Убрано всё лишнее.
 
-zone 14:
+zone 12:
+    rev 1 -> rev 2
+        [Eng]: Compact design. Removed all unnecessary.
+        [Rus]: Компактный дизайн. Убрано всё лишнее.
+
+zone 15:
     rev 1 -> rev 2
         [Eng]: The steering system is changed in favor of better maneuverability. Protection improved.
         [Rus]: Рулевая система изменена в пользу лучшей маневренности. Защита улучшена.
 
-zone 15:
+zone 16:
     rev 1 -> rev 2
         [Eng]: Catapult is greatly simplified. The frame is raised for safety.
         [Rus]: Катапульта значительно упрощена. Каркас поднят для безопасности.

@@ -3,8 +3,8 @@
 <Machine version="1" bsgVersion="1.3" name="yaga_zone14_rev1">
     <!--The machine's position and rotation.-->
     <Global>
-        <Position x="5.709539" y="1.378916" z="5.332152" />
-        <Rotation x="3.791954E-15" y="0.05520653" z="-1.798858E-08" w="0.998475" />
+        <Position x="0" y="3.378922" z="0" />
+        <Rotation x="0" y="0" z="0" w="1" />
     </Global>
     <!--The machine's additional data or modded data.-->
     <Data>
@@ -12,7 +12,7 @@
     </Data>
     <!--The machine's blocks.-->
     <Blocks>
-        <Block id="0" guid="2a8c8593-cb21-4194-bc1b-04b7fe443c36">
+        <Block id="0" guid="016913b8-0d06-451a-a802-8aa1978cfb90">
             <Transform>
                 <Position x="0" y="0" z="0" />
                 <Rotation x="0" y="0" z="0" w="1" />
@@ -20,7 +20,117 @@
             </Transform>
             <Data />
         </Block>
-        <Block id="1" guid="d5df85f1-9218-4997-a2ea-28aab3cd4933">
+        <Block id="1" guid="5cc69a84-3f34-4ad1-b85c-9397acd568ff">
+            <Transform>
+                <Position x="-0.5" y="0" z="0" />
+                <Rotation x="0" y="-0.7071068" z="0" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="5b77bab9-2a80-4eaa-a2cc-04c0685b91fa">
+            <Transform>
+                <Position x="0.5" y="0" z="0" />
+                <Rotation x="0" y="0.7071068" z="0" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="f7ac59cd-e56a-4f6f-9689-ed766034b05e">
+            <Transform>
+                <Position x="2.000001" y="0" z="-0.5000003" />
+                <Rotation x="0" y="1" z="0" w="5.960464E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="19f40daf-c8c8-4591-b0f6-881f9299ec2d">
+            <Transform>
+                <Position x="-2.000001" y="0" z="-0.5000003" />
+                <Rotation x="0" y="-1" z="0" w="5.960464E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="1ae98032-8690-4e2f-9817-87bf2febaee5">
+            <Transform>
+                <Position x="2.000001" y="0" z="0.5000003" />
+                <Rotation x="4.371138E-08" y="-5.960464E-08" z="-4.371139E-08" w="-1" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="2620ffa2-66fd-485f-bb8b-5bd0e3b1a985">
+            <Transform>
+                <Position x="-2.000001" y="0" z="0.5000003" />
+                <Rotation x="-4.371139E-08" y="-5.960463E-08" z="4.371138E-08" w="1" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="1b62e8a8-4eae-4db6-86f8-e94cb558b064">
+            <Transform>
+                <Position x="2.000001" y="0" z="-2.500001" />
+                <Rotation x="0" y="1" z="0" w="5.960464E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="cc02d932-f958-44af-86df-8a7cb982696c">
+            <Transform>
+                <Position x="-2.000001" y="0" z="-2.500001" />
+                <Rotation x="0" y="-1" z="0" w="5.960464E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="e9722676-63e2-4261-93a8-a8bdeff0aaa9">
+            <Transform>
+                <Position x="2.000001" y="0" z="2.500001" />
+                <Rotation x="4.371138E-08" y="-5.960464E-08" z="-4.371139E-08" w="-1" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="d7b1e8db-4b4f-4104-95b7-4c059756cc80">
+            <Transform>
+                <Position x="-2.000001" y="0" z="2.500001" />
+                <Rotation x="-4.371139E-08" y="-5.960463E-08" z="4.371138E-08" w="1" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="6b98569a-4d3d-4fd4-bb44-a15e54918f6b">
             <Transform>
                 <Position x="0" y="0" z="-0.5" />
                 <Rotation x="0" y="1" z="0" w="0" />
@@ -31,297 +141,10 @@
                 <Integer key="length">2</Integer>
             </Data>
         </Block>
-        <Block id="15" guid="01d71d84-3318-4344-9122-cf7523d65bd0">
-            <Transform>
-                <Position x="0.5" y="0" z="-2.000001" />
-                <Rotation x="0" y="0.7071068" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="15" guid="b2980380-5dc6-4f45-9ad2-6b9b5dd326bc">
-            <Transform>
-                <Position x="-0.5" y="0" z="-2.000001" />
-                <Rotation x="0" y="-0.7071068" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="28" guid="0203a9ed-06b6-4978-bff7-b8da3d4a72ff">
-            <Transform>
-                <Position x="-0.5" y="0" z="2.000001" />
-                <Rotation x="0" y="-0.7071068" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <StringArray key="bmt-left">LeftArrow</StringArray>
-                <StringArray key="bmt-right">RightArrow</StringArray>
-                <Single key="bmt-rotation-speed">1</Single>
-                <Single key="bmt-tension">1</Single>
-                <Boolean key="bmt-autoReturn">False</Boolean>
-                <Boolean key="bmt-uselimits">True</Boolean>
-                <SingleArray key="bmt-limits">
-                    <Single>40</Single>
-                    <Single>40</Single>
-                </SingleArray>
-                <Boolean key="flipped">False</Boolean>
-            </Data>
-        </Block>
-        <Block id="28" guid="1573007e-5895-464d-88e9-710ba8587947">
-            <Transform>
-                <Position x="0.5" y="0" z="2.000001" />
-                <Rotation x="0" y="0.7071068" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <StringArray key="bmt-left">LeftArrow</StringArray>
-                <StringArray key="bmt-right">RightArrow</StringArray>
-                <Single key="bmt-rotation-speed">1</Single>
-                <Single key="bmt-tension">1</Single>
-                <Boolean key="bmt-autoReturn">False</Boolean>
-                <Boolean key="bmt-uselimits">True</Boolean>
-                <SingleArray key="bmt-limits">
-                    <Single>40</Single>
-                    <Single>40</Single>
-                </SingleArray>
-                <Boolean key="flipped">False</Boolean>
-            </Data>
-        </Block>
-        <Block id="46" guid="791749fe-1a14-44d8-bb4c-47d2e9f4ae29">
-            <Transform>
-                <Position x="1.5" y="0" z="-2.000001" />
-                <Rotation x="0" y="0.7071068" z="0" w="0.7071069" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Single key="bmt-speed">1</Single>
-                <Single key="bmt-acceleration">Infinity</Single>
-                <Boolean key="bmt-automatic">False</Boolean>
-                <Boolean key="bmt-toggle-mode">False</Boolean>
-                <Boolean key="bmt-auto-brake">True</Boolean>
-                <StringArray key="bmt-forward">UpArrow</StringArray>
-                <StringArray key="bmt-backward">DownArrow</StringArray>
-                <Boolean key="bmt-opt-collider">False</Boolean>
-                <Single key="bmt-contact">0.1</Single>
-                <Boolean key="flipped">False</Boolean>
-            </Data>
-        </Block>
-        <Block id="46" guid="36d5f665-fb7f-497c-afb9-81f84ad91cb3">
-            <Transform>
-                <Position x="1.5" y="2.384186E-06" z="2.000001" />
-                <Rotation x="1.053671E-07" y="0.7071069" z="-1.053671E-07" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Single key="bmt-speed">1</Single>
-                <Single key="bmt-acceleration">Infinity</Single>
-                <Boolean key="bmt-automatic">False</Boolean>
-                <Boolean key="bmt-toggle-mode">False</Boolean>
-                <Boolean key="bmt-auto-brake">True</Boolean>
-                <StringArray key="bmt-forward">UpArrow</StringArray>
-                <StringArray key="bmt-backward">DownArrow</StringArray>
-                <Boolean key="bmt-opt-collider">False</Boolean>
-                <Single key="bmt-contact">0.1</Single>
-                <Boolean key="flipped">False</Boolean>
-            </Data>
-        </Block>
-        <Block id="46" guid="34024959-7f67-4ac1-aa57-37d864c9e6cd">
-            <Transform>
-                <Position x="-1.5" y="2.384186E-06" z="2.000001" />
-                <Rotation x="1.053671E-07" y="-0.7071069" z="1.053671E-07" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Single key="bmt-speed">1</Single>
-                <Single key="bmt-acceleration">Infinity</Single>
-                <Boolean key="bmt-automatic">False</Boolean>
-                <Boolean key="bmt-toggle-mode">False</Boolean>
-                <Boolean key="bmt-auto-brake">True</Boolean>
-                <StringArray key="bmt-forward">UpArrow</StringArray>
-                <StringArray key="bmt-backward">DownArrow</StringArray>
-                <Boolean key="bmt-opt-collider">False</Boolean>
-                <Single key="bmt-contact">0.1</Single>
-                <Boolean key="flipped">True</Boolean>
-            </Data>
-        </Block>
-        <Block id="46" guid="c55b5256-26a9-40ba-8b41-68d191796c32">
-            <Transform>
-                <Position x="-1.5" y="0" z="-2.000001" />
-                <Rotation x="0" y="-0.7071068" z="0" w="0.7071069" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Single key="bmt-speed">1</Single>
-                <Single key="bmt-acceleration">Infinity</Single>
-                <Boolean key="bmt-automatic">False</Boolean>
-                <Boolean key="bmt-toggle-mode">False</Boolean>
-                <Boolean key="bmt-auto-brake">True</Boolean>
-                <StringArray key="bmt-forward">UpArrow</StringArray>
-                <StringArray key="bmt-backward">DownArrow</StringArray>
-                <Boolean key="bmt-opt-collider">False</Boolean>
-                <Single key="bmt-contact">0.1</Single>
-                <Boolean key="flipped">True</Boolean>
-            </Data>
-        </Block>
-        <Block id="29" guid="ac4485d9-3657-4996-a57d-4a02202fdd88">
-            <Transform>
-                <Position x="-2.5" y="1.907349E-06" z="2" />
-                <Rotation x="2.107342E-08" y="-0.7071069" z="2.107342E-08" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="29" guid="438b3d58-855c-4f53-a365-128d46158a6f">
-            <Transform>
-                <Position x="-2.5" y="-4.768372E-07" z="-2.000001" />
-                <Rotation x="-4.214684E-08" y="-0.7071068" z="-4.214684E-08" w="0.7071069" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="29" guid="bec7df2c-9b2e-421a-b2ae-65b4ffe16370">
-            <Transform>
-                <Position x="2.5" y="-4.768372E-07" z="-2.000001" />
-                <Rotation x="-4.214684E-08" y="0.7071068" z="4.214684E-08" w="0.7071069" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="29" guid="75b21667-918b-432f-b3b5-a6232d6c0661">
-            <Transform>
-                <Position x="2.5" y="1.907349E-06" z="2" />
-                <Rotation x="2.107342E-08" y="0.7071069" z="-2.107342E-08" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="7" guid="b44e4c05-ba55-4223-bda1-e34272d208d2">
-            <Transform>
-                <Position x="-1" y="-0.5" z="-2.000001" />
-                <Rotation x="0.7071068" y="-4.214685E-08" z="4.214685E-08" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Vector3 key="start-position">
-                    <X>0</X>
-                    <Y>0</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-position">
-                    <X>0.9999998</X>
-                    <Y>2.000002</Y>
-                    <Z>-2.384186E-07</Z>
-                </Vector3>
-                <Vector3 key="start-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-            </Data>
-        </Block>
-        <Block id="7" guid="054fee6b-b0a4-45d6-8930-62a6efaacfcb">
-            <Transform>
-                <Position x="0" y="-0.5" z="0" />
-                <Rotation x="0.7071068" y="0" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Vector3 key="start-position">
-                    <X>0</X>
-                    <Y>0</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-position">
-                    <X>0.9999999</X>
-                    <Y>-2.000002</Y>
-                    <Z>2.384186E-07</Z>
-                </Vector3>
-                <Vector3 key="start-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-            </Data>
-        </Block>
-        <Block id="7" guid="9f477742-b83c-46f7-a3e9-4496ea1c2ceb">
-            <Transform>
-                <Position x="0" y="-0.5" z="2.000001" />
-                <Rotation x="0.7071068" y="0" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Vector3 key="start-position">
-                    <X>0</X>
-                    <Y>0</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-position">
-                    <X>-3.79267E-08</X>
-                    <Y>-2.000002</Y>
-                    <Z>2.384186E-07</Z>
-                </Vector3>
-                <Vector3 key="start-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-                <Vector3 key="end-rotation">
-                    <X>90</X>
-                    <Y>340.0775</Y>
-                    <Z>0</Z>
-                </Vector3>
-            </Data>
-        </Block>
-        <Block id="32" guid="f71ac790-fb7f-4519-a0a1-a4c8f8708161">
-            <Transform>
-                <Position x="0" y="0" z="-2.500001" />
-                <Rotation x="0" y="1" z="0" w="0" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="32" guid="1c7245a7-341c-4846-8492-66b587edd374">
-            <Transform>
-                <Position x="0" y="0.5" z="-1" />
-                <Rotation x="-0.7071068" y="0" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="32" guid="e796226e-3e8e-4869-a634-9a8f8661657c">
-            <Transform>
-                <Position x="0" y="0.5" z="-2.000001" />
-                <Rotation x="-0.7071068" y="0" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="32" guid="0c447459-886a-4899-ab7a-7a5924e096d1">
-            <Transform>
-                <Position x="0" y="0.5" z="0" />
-                <Rotation x="-0.7071068" y="0" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="1" guid="fef810cc-631d-4762-9ce2-f28f3f1bd758">
+        <Block id="1" guid="af23e7fc-e55f-47c9-9731-c1071a17b61f">
             <Transform>
                 <Position x="0" y="0" z="0.5" />
-                <Rotation x="0" y="0" z="0" w="1" />
+                <Rotation x="4.371139E-08" y="-1.910685E-15" z="-4.371139E-08" w="-1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
             <Data>
@@ -329,29 +152,279 @@
                 <Integer key="length">2</Integer>
             </Data>
         </Block>
-        <Block id="32" guid="c90872d0-1680-478a-932a-5eef3f41be74">
+        <Block id="1" guid="314e6a4c-ca1a-4f0f-aee5-ae72e24908dc">
+            <Transform>
+                <Position x="0" y="0" z="-2.500001" />
+                <Rotation x="0" y="1" z="0" w="0" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="af33c61c-c8d2-481e-a4d4-bec0b31a0a1f">
             <Transform>
                 <Position x="0" y="0" z="2.500001" />
-                <Rotation x="0" y="0" z="0" w="1" />
+                <Rotation x="4.371139E-08" y="-1.910685E-15" z="-4.371139E-08" w="-1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
         </Block>
-        <Block id="32" guid="f97863d3-4f67-4f88-8eae-cf1b917250a8">
+        <Block id="1" guid="50553fd5-b877-4bea-82da-63bed3f234cf">
             <Transform>
-                <Position x="0" y="0.5" z="2.000001" />
-                <Rotation x="-0.7071068" y="0" z="0" w="0.7071068" />
+                <Position x="-1.500001" y="0" z="-4.000002" />
+                <Rotation x="0" y="0.7071069" z="0" w="0.7071068" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
         </Block>
-        <Block id="24" guid="0ab492d1-5530-4c36-bb43-57416b67e037">
+        <Block id="1" guid="830dabd7-99c2-411f-b7ce-d85f3b79365e">
             <Transform>
-                <Position x="0" y="0.5" z="1" />
-                <Rotation x="-0.7071068" y="0" z="0" w="0.7071068" />
+                <Position x="1.500001" y="0" z="-4.000002" />
+                <Rotation x="0" y="-0.7071069" z="0" w="0.7071068" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="2aded816-9af3-4b73-abe1-46be5d3fb04b">
+            <Transform>
+                <Position x="-1.500001" y="0" z="4.000002" />
+                <Rotation x="3.552714E-15" y="-0.7071068" z="-6.181725E-08" w="-0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="865f387b-4413-4a58-ab33-962ce117d5b1">
+            <Transform>
+                <Position x="1.500001" y="0" z="4.000002" />
+                <Rotation x="-6.181725E-08" y="-0.7071068" z="3.552714E-15" w="0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="d9e2cc5f-ba4a-4fa3-8a8b-1ae45b81fdcf">
+            <Transform>
+                <Position x="-1.500001" y="0" z="-2.000001" />
+                <Rotation x="0" y="0.7071069" z="0" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="e69c63cd-7a5c-4c42-8379-424616c53d06">
+            <Transform>
+                <Position x="1.500001" y="0" z="-2.000001" />
+                <Rotation x="0" y="-0.7071069" z="0" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="58d69b86-640f-4ef9-83db-83fc0fa1ee29">
+            <Transform>
+                <Position x="-1.500001" y="0" z="2.000001" />
+                <Rotation x="3.552714E-15" y="-0.7071068" z="-6.181725E-08" w="-0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="1" guid="bbb1709f-f1bf-402a-b522-a102ee2d8ac1">
+            <Transform>
+                <Position x="1.500001" y="0" z="2.000001" />
+                <Rotation x="-6.181725E-08" y="-0.7071068" z="3.552714E-15" w="0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Integer key="length">1</Integer>
+            </Data>
+        </Block>
+        <Block id="16" guid="992b1e35-dd2b-457a-b0cb-5c566e18859d">
+            <Transform>
+                <Position x="-2.000001" y="-0.5" z="-4.000002" />
+                <Rotation x="0.7071068" y="4.214685E-08" z="-4.214685E-08" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Single key="bmt-spring">1</Single>
+                <Single key="bmt-damper">1</Single>
+            </Data>
+        </Block>
+        <Block id="16" guid="2542aa36-7621-4009-a413-e139a17d70be">
+            <Transform>
+                <Position x="2.000001" y="-0.5" z="-4.000002" />
+                <Rotation x="0.7071068" y="-4.214685E-08" z="4.214685E-08" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Single key="bmt-spring">1</Single>
+                <Single key="bmt-damper">1</Single>
+            </Data>
+        </Block>
+        <Block id="16" guid="0fe52e6b-4324-445f-a742-f02c28685af1">
+            <Transform>
+                <Position x="-2.000001" y="-0.5" z="4.000002" />
+                <Rotation x="-7.305546E-08" y="-0.7071069" z="0.7071068" w="-7.305547E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Single key="bmt-spring">1</Single>
+                <Single key="bmt-damper">1</Single>
+            </Data>
+        </Block>
+        <Block id="16" guid="21c17248-25ec-4277-bb51-a85fa6093d29">
+            <Transform>
+                <Position x="2.000001" y="-0.5" z="4.000002" />
+                <Rotation x="1.123822E-08" y="-0.7071069" z="0.7071068" w="1.123823E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Single key="bmt-spring">1</Single>
+                <Single key="bmt-damper">1</Single>
+            </Data>
+        </Block>
+        <Block id="28" guid="54f66fbe-4d37-49cd-8164-44cd8eb7b214">
+            <Transform>
+                <Position x="-2.500001" y="-2" z="4.000001" />
+                <Rotation x="1.264406E-07" y="-0.7071069" z="-1.264405E-07" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <StringArray key="bmt-left">LeftArrow</StringArray>
+                <StringArray key="bmt-right">RightArrow</StringArray>
+                <Single key="bmt-rotation-speed">1</Single>
+                <Single key="bmt-tension">1</Single>
+                <Boolean key="bmt-autoReturn">False</Boolean>
+                <Boolean key="bmt-uselimits">True</Boolean>
+                <SingleArray key="bmt-limits">
+                    <Single>40</Single>
+                    <Single>40</Single>
+                </SingleArray>
+                <Boolean key="flipped">False</Boolean>
+            </Data>
+        </Block>
+        <Block id="28" guid="5a9df404-7beb-408a-b6a1-673d616279a3">
+            <Transform>
+                <Position x="2.500001" y="-2" z="4.000001" />
+                <Rotation x="1.264406E-07" y="0.7071068" z="1.264405E-07" w="0.7071068" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <StringArray key="bmt-left">LeftArrow</StringArray>
+                <StringArray key="bmt-right">RightArrow</StringArray>
+                <Single key="bmt-rotation-speed">1</Single>
+                <Single key="bmt-tension">1</Single>
+                <Boolean key="bmt-autoReturn">False</Boolean>
+                <Boolean key="bmt-uselimits">True</Boolean>
+                <SingleArray key="bmt-limits">
+                    <Single>40</Single>
+                    <Single>40</Single>
+                </SingleArray>
+                <Boolean key="flipped">False</Boolean>
+            </Data>
+        </Block>
+        <Block id="46" guid="f8b7d3a9-3291-4688-9365-4bd24b8588c3">
+            <Transform>
+                <Position x="3.500001" y="-1.999998" z="4.000001" />
+                <Rotation x="2.107343E-07" y="0.7071069" z="4.214685E-08" w="0.7071067" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Single key="bmt-speed">1</Single>
+                <Single key="bmt-acceleration">Infinity</Single>
+                <Boolean key="bmt-automatic">False</Boolean>
+                <Boolean key="bmt-toggle-mode">False</Boolean>
+                <Boolean key="bmt-auto-brake">True</Boolean>
+                <StringArray key="bmt-forward">UpArrow</StringArray>
+                <StringArray key="bmt-backward">DownArrow</StringArray>
+                <Boolean key="bmt-opt-collider">False</Boolean>
+                <Single key="bmt-contact">0.1</Single>
+                <Boolean key="flipped">False</Boolean>
+            </Data>
+        </Block>
+        <Block id="46" guid="1827636b-feac-4283-ae0d-f2f6fdc07110">
+            <Transform>
+                <Position x="-3.500001" y="-1.999998" z="4.000001" />
+                <Rotation x="2.528811E-07" y="-0.7071069" z="2.009719E-14" w="0.7071067" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Single key="bmt-speed">1</Single>
+                <Single key="bmt-acceleration">Infinity</Single>
+                <Boolean key="bmt-automatic">False</Boolean>
+                <Boolean key="bmt-toggle-mode">False</Boolean>
+                <Boolean key="bmt-auto-brake">True</Boolean>
+                <StringArray key="bmt-forward">UpArrow</StringArray>
+                <StringArray key="bmt-backward">DownArrow</StringArray>
+                <Boolean key="bmt-opt-collider">False</Boolean>
+                <Single key="bmt-contact">0.1</Single>
+                <Boolean key="flipped">True</Boolean>
+            </Data>
+        </Block>
+        <Block id="46" guid="e0b2ac45-8bae-44db-9552-c3b794844bc4">
+            <Transform>
+                <Position x="-2.500001" y="-2" z="-4.000002" />
+                <Rotation x="4.214684E-08" y="-0.7071068" z="-4.214685E-08" w="0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Single key="bmt-speed">1</Single>
+                <Single key="bmt-acceleration">Infinity</Single>
+                <Boolean key="bmt-automatic">False</Boolean>
+                <Boolean key="bmt-toggle-mode">False</Boolean>
+                <Boolean key="bmt-auto-brake">True</Boolean>
+                <StringArray key="bmt-forward">UpArrow</StringArray>
+                <StringArray key="bmt-backward">DownArrow</StringArray>
+                <Boolean key="bmt-opt-collider">False</Boolean>
+                <Single key="bmt-contact">0.1</Single>
+                <Boolean key="flipped">True</Boolean>
+            </Data>
+        </Block>
+        <Block id="46" guid="63930937-eeff-402a-9224-ee52fea64b5e">
+            <Transform>
+                <Position x="2.500001" y="-2" z="-4.000002" />
+                <Rotation x="4.214684E-08" y="0.7071068" z="4.214685E-08" w="0.7071069" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+                <Single key="bmt-speed">1</Single>
+                <Single key="bmt-acceleration">Infinity</Single>
+                <Boolean key="bmt-automatic">False</Boolean>
+                <Boolean key="bmt-toggle-mode">False</Boolean>
+                <Boolean key="bmt-auto-brake">True</Boolean>
+                <StringArray key="bmt-forward">UpArrow</StringArray>
+                <StringArray key="bmt-backward">DownArrow</StringArray>
+                <Boolean key="bmt-opt-collider">False</Boolean>
+                <Single key="bmt-contact">0.1</Single>
+                <Boolean key="flipped">False</Boolean>
+            </Data>
         </Block>
     </Blocks>
 </Machine>
