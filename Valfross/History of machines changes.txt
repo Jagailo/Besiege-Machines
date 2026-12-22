@@ -1,0 +1,9 @@
+Zone 39:
+    rev 1 -> rev 2
+        [ENG]: The wood block under the central wheel is replaced with a piston. Minor changes in the bracing system.
+        [RUS]: Блок дерева под центральным колесом заменён на поршень. Небольшие изменения в системе распорок.
+
+Zone 40:
+    rev 1 -> rev 2
+        [ENG]: The machine is slightly simplified for easier use. The working principle is the same.
+        [RUS]: Машина немного упрощена для удобства использования. Принцип работы тот же.

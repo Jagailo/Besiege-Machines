@@ -1,0 +1,17 @@
+--- [ENG] ------
+
+    Machine controls:
+    - Numpad 2 - Numpad 8: first steering
+    - Numpad 1 - Numpad 7: second steering
+    - Numpad 3 - Numpad 9: third steering
+
+    - H: extend the pistons
+
+--- [RUS] ------
+
+    Управление машиной:
+    - Numpad 2 - Numpad 8: первое рулевое управление
+    - Numpad 1 - Numpad 7: второе рулевое управление
+    - Numpad 3 - Numpad 9: третье рулевое управление
+
+    - H: выдвинуть поршни

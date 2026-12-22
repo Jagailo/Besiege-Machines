@@ -1,0 +1,39 @@
+Zone 1:
+    rev 1 -> rev 2
+        [ENG]: Compact design. Removed all unnecessary parts.
+        [RUS]: Компактный дизайн. Убрано всё лишнее.
+
+Zone 2:
+    rev 1 -> rev 2
+        [ENG]: Compact design. Removed all unnecessary parts.
+        [RUS]: Компактный дизайн. Убрано всё лишнее.
+
+Zone 4:
+    rev 1 -> rev 2
+        [ENG]: A more compact shape of the machine. Controllability improved.
+        [RUS]: Более компактная форма машины. Управляемость улучшена.
+
+Zone 8:
+    rev 1 -> rev 2
+        [ENG]: Compact design. Removed all unnecessary parts.
+        [RUS]: Компактный дизайн. Убрано всё лишнее.
+
+Zone 9:
+    rev 1 -> rev 2
+        [ENG]: Compact design. Removed all unnecessary parts.
+        [RUS]: Компактный дизайн. Убрано всё лишнее.
+
+Zone 11:
+    rev 1 -> rev 2
+        [ENG]: Compact design. Removed all unnecessary parts.
+        [RUS]: Компактный дизайн. Убрано всё лишнее.
+
+Zone 15:
+    rev 1 -> rev 2
+        [ENG]: Steering reworked for better maneuverability. Protection improved.
+        [RUS]: Рулевая система переделана для лучшей манёвренности. Защита улучшена.
+
+Zone 16:
+    rev 1 -> rev 2
+        [ENG]: The catapult is greatly simplified. The frame is raised for safety.
+        [RUS]: Катапульта значительно упрощена. Каркас поднят для безопасности.

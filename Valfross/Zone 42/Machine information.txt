@@ -1,0 +1,47 @@
+--- [ENG] ------
+
+    Machine controls:
+    - Up Arrow: go forward
+    - Down Arrow: go back
+
+    - Numpad 8: fly forward
+    - Numpad 2: fly back
+    - Numpad 6: turn right
+    - Numpad 4: turn left
+
+    - Left Shift: fly up at full power
+    - Left Ctrl: fly down at full power
+
+    - Numpad 7: raise the top-left (northwest) corner
+    - Numpad 9: raise the top-right (northeast) corner
+    - Numpad 1: raise the bottom-left (southwest) corner
+    - Numpad 3: raise the bottom-right (southeast) corner
+
+    - Q: lower the top-left (northwest) corner
+    - E: lower the top-right (northeast) corner
+    - Z: lower the bottom-left (southwest) corner
+    - C: lower the bottom-right (southeast) corner
+
+--- [RUS] ------
+
+    Управление машиной:
+    - Стрелка вверх: ехать вперёд
+    - Стрелка вниз: ехать назад
+
+    - Numpad 8: лететь вперёд
+    - Numpad 2: лететь назад
+    - Numpad 6: повернуть вправо
+    - Numpad 4: повернуть влево
+
+    - Левый Shift: лететь вверх на полной мощности
+    - Левый Ctrl: лететь вниз на полной мощности
+
+    - Numpad 7: поднять вверх левый верхний (северо-западный) угол
+    - Numpad 9: поднять вверх правый верхний (северо-восточный) угол
+    - Numpad 1: поднять вверх левый нижний (юго-западный) угол
+    - Numpad 3: поднять вверх правый нижний (юго-восточный) угол
+
+    - Q: опустить вниз левый верхний (северо-западный) угол
+    - E: опустить вниз правый верхний (северо-восточный) угол
+    - Z: опустить вниз левый нижний (юго-западный) угол
+    - C: опустить вниз правый нижний (юго-восточный) угол

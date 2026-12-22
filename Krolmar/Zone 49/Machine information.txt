@@ -1,10 +1,10 @@
 --- [ENG] ------
 
-    Machine control:
-    - Up arrow: move forward
-    - Right arrow: move right
-    - Down arrow: move back
-    - Left arrow: move left
+    Machine controls:
+    - Up Arrow: move forward
+    - Right Arrow: move right
+    - Down Arrow: move back
+    - Left Arrow: move left
 
     - Q: go down
     - E: go up
@@ -26,8 +26,8 @@
     - Q: опуститься
     - E: подняться
 
-    - 1: сбросить 1-ую бомбу
-    - 2: сбросить 2-ую бомбу
-    - 3: сбросить 3-ью бомбу
-    - 4: сбросить 4-ую бомбу
-    - 5: сбросить 5-ую бомбу
+    - 1: сбросить 1-ю бомбу
+    - 2: сбросить 2-ю бомбу
+    - 3: сбросить 3-ю бомбу
+    - 4: сбросить 4-ю бомбу
+    - 5: сбросить 5-ю бомбу

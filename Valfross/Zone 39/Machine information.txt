@@ -1,0 +1,7 @@
+--- [ENG] ------
+
+    Don't use the pistons in this machine (key H).
+
+--- [RUS] ------
+
+    Не используйте поршни в этой машине (клавиша H).

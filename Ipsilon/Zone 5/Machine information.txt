@@ -1,0 +1,7 @@
+--- [ENG] ------
+
+    As soon as you press Play, fire the cannon (key C).
+
+--- [RUS] ------
+
+    Как только нажмёте Play, выстрелите из пушки (клавиша C).

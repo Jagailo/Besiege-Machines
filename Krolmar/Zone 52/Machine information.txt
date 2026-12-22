@@ -1,8 +1,8 @@
 --- [ENG] ------
 
-    Machine control:
-    - Numpad 2: grap up
-    - Numpad 8: grap down
+    Machine controls:
+    - Numpad 2: raise the grabber
+    - Numpad 8: lower the grabber
 
     - H: extend the piston
 
@@ -10,6 +10,6 @@
 
     Управление машиной:
     - Numpad 2: поднять захват
-    - Numpad 8: опыстить захват
+    - Numpad 8: опустить захват
 
     - H: выдвинуть поршень

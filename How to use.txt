@@ -1,0 +1,13 @@
+--- [ENG] ------
+
+    1. Go to the directory: "{SteamLibrary}\steamapps\common\Besiege\Besiege_Data\SavedMachines\".
+    2. Copy the .bsg files of the machines you need into this directory.
+
+    P.S. There will be no thumbnails - this is normal.
+
+--- [RUS] ------
+
+    1. Перейдите в директорию: "{SteamLibrary}\steamapps\common\Besiege\Besiege_Data\SavedMachines\".
+    2. Скопируйте в неё файлы .bsg нужных вам машин.
+
+    P.S. Иконок машин не будет - это нормально.
