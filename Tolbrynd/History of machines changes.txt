@@ -15,9 +15,5 @@ Zone 27:
 
 Zone 29:
     rev 1 -> rev 2
-        [ENG]: The machine is greatly simplified. Now the machine is on top and safe.
-        [RUS]: Машина значительно упрощена. Теперь машина находится наверху в безопасности.
-
-    rev 2 -> rev 3
         [ENG]: The machine is explosion-proof and now stands on the ground.
         [RUS]: Машина взрывоустойчива и теперь стоит на земле.
