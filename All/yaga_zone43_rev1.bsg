@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--Besiege machine save file.-->
-<Machine version="1" bsgVersion="1.3" name="yaga_zone43_rev1">
+<Machine version="1" bsgVersion="1.4" name="yaga_zone43_rev1">
     <!--The machine's position and rotation.-->
     <Global>
         <Position x="-1.223027" y="1.378922" z="0.6111478" />
-        <Rotation x="0" y="0.447014" z="0" w="0.8945269" />
+        <Rotation x="0" y="0.447014" z="0" w="0.894527" />
     </Global>
     <!--The machine's additional data or modded data.-->
     <Data>
@@ -18,7 +18,9 @@
                 <Rotation x="0" y="0" z="0" w="1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="63" guid="c30cac03-4258-464f-bf29-4eca7c7ff3e4">
             <Transform>
@@ -97,6 +99,7 @@
                     <Single>40</Single>
                     <Single>40</Single>
                 </SingleArray>
+                <Integer key="bmt-version">0</Integer>
                 <Boolean key="flipped">False</Boolean>
             </Data>
         </Block>
@@ -117,6 +120,7 @@
                     <Single>40</Single>
                     <Single>40</Single>
                 </SingleArray>
+                <Integer key="bmt-version">0</Integer>
                 <Boolean key="flipped">False</Boolean>
             </Data>
         </Block>

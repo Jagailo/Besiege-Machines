@@ -7,3 +7,18 @@ Zone 40:
     rev 1 -> rev 2
         [ENG]: The machine is slightly simplified for easier use. The working principle is the same.
         [RUS]: Машина немного упрощена для удобства использования. Принцип работы тот же.
+
+Zone 41:
+    rev 1 -> rev 2
+        [ENG]: Added a version of the machine without bombs, for getting an achievement.
+        [RUS]: Добавлена версия машины без бомб, для получения достижения.
+
+Zone 42:
+    rev 1 -> rev 2
+        [ENG]: The machine is reworked to deliver the cube to the goal after the game update, which removed zero gravity.
+        [RUS]: Машина переработана, чтобы довезти куб до цели после обновления игры, в котором больше нет нулевой гравитации.
+
+Zone 44:
+    rev 1 -> rev 2
+        [ENG]: A more convenient version of the machine with a flamethrower, because after the game update the bonfires on the pedestals must be set on fire first. To rotate the lower disc, use key K to extend the necessary pistons. Key J is for the middle disc pistons, key H is for the upper disc pistons.
+        [RUS]: Более удобная версия машины с огнемётом, так как после обновления игры сначала нужно поджечь костры на постаментах. Для поворота нижнего диска используйте клавишу K для выдвижения нужных поршней. Клавиша J - для поршней среднего диска, клавиша H - для поршней верхнего диска.

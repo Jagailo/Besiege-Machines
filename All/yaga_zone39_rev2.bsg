@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--Besiege machine save file.-->
-<Machine version="1" bsgVersion="1.3" name="yaga_zone39_rev2">
+<Machine version="1" bsgVersion="1.4" name="yaga_zone39_rev2">
     <!--The machine's position and rotation.-->
     <Global>
         <Position x="0" y="0.9618312" z="0" />
@@ -18,7 +18,9 @@
                 <Rotation x="0" y="0" z="0" w="1" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
-            <Data />
+            <Data>
+                <Integer key="bmt-version">0</Integer>
+            </Data>
         </Block>
         <Block id="1" guid="dc69c5d8-f013-458b-9e04-563d6025156e">
             <Transform>
@@ -42,17 +44,6 @@
                 <Integer key="length">2</Integer>
             </Data>
         </Block>
-        <Block id="1" guid="38940b15-db94-4009-bd10-7b84d23b0094">
-            <Transform>
-                <Position x="-1" y="0" z="-0.5000001" />
-                <Rotation x="0" y="1" z="0" w="-5.960464E-08" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Integer key="length">2</Integer>
-            </Data>
-        </Block>
         <Block id="1" guid="1b7ef498-98a1-4c7e-bbc9-fdc638e95c57">
             <Transform>
                 <Position x="1" y="0" z="-0.5000001" />
@@ -62,17 +53,6 @@
             <Data>
                 <Integer key="bmt-version">0</Integer>
                 <Integer key="length">2</Integer>
-            </Data>
-        </Block>
-        <Block id="1" guid="827fe065-f2fc-4314-82d1-b0c9c464cd47">
-            <Transform>
-                <Position x="-0.5000007" y="0" z="-2.000001" />
-                <Rotation x="0" y="0.7071069" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Integer key="length">1</Integer>
             </Data>
         </Block>
         <Block id="1" guid="263570e8-25ae-4145-a37c-eb9e4f0946d9">
@@ -95,17 +75,6 @@
             <Data>
                 <Integer key="bmt-version">0</Integer>
                 <Integer key="length">2</Integer>
-            </Data>
-        </Block>
-        <Block id="1" guid="5fccefcb-d35f-424b-9968-5701b8656443">
-            <Transform>
-                <Position x="-0.5" y="0" z="2.000001" />
-                <Rotation x="0" y="0.7071069" z="0" w="0.7071068" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data>
-                <Integer key="bmt-version">0</Integer>
-                <Integer key="length">1</Integer>
             </Data>
         </Block>
         <Block id="2" guid="261b6771-710c-4052-af1a-f9cc1255462e">
@@ -435,7 +404,7 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>4.768392E-07</X>
+                    <X>4.768401E-07</X>
                     <Y>2.000002</Y>
                     <Z>0</Z>
                 </Vector3>
@@ -464,7 +433,7 @@
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="end-position">
-                    <X>-4.768352E-07</X>
+                    <X>-4.768343E-07</X>
                     <Y>-2.000002</Y>
                     <Z>-4.768372E-07</Z>
                 </Vector3>
@@ -683,7 +652,7 @@
                 </Vector3>
                 <Vector3 key="end-position">
                     <X>1</X>
-                    <Y>-1.311302E-06</Y>
+                    <Y>-1.788139E-06</Y>
                     <Z>0</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
@@ -787,14 +756,6 @@
             <Transform>
                 <Position x="1.000001" y="0.4999999" z="-2.000001" />
                 <Rotation x="-0.5000001" y="0.5" z="0.5" w="0.5000001" />
-                <Scale x="1" y="1" z="1" />
-            </Transform>
-            <Data />
-        </Block>
-        <Block id="24" guid="798c0879-2a79-47a4-9405-aa580de15fc9">
-            <Transform>
-                <Position x="-0.5000004" y="0" z="-2.000001" />
-                <Rotation x="-0.5" y="-0.5" z="0.5" w="0.5" />
                 <Scale x="1" y="1" z="1" />
             </Transform>
             <Data />
@@ -1622,7 +1583,7 @@
                     <Z>4.690184E-05</Z>
                 </Vector3>
                 <Vector3 key="end-rotation">
-                    <X>6.830181E-06</X>
+                    <X>6.83018E-06</X>
                     <Y>270</Y>
                     <Z>3.665657E-05</Z>
                 </Vector3>
@@ -1646,7 +1607,7 @@
                     <Z>1.500003</Z>
                 </Vector3>
                 <Vector3 key="start-rotation">
-                    <X>-6.830196E-06</X>
+                    <X>-6.830197E-06</X>
                     <Y>90.00003</Y>
                     <Z>4.348673E-05</Z>
                 </Vector3>
@@ -1714,6 +1675,33 @@
                     <Z>3.324146E-05</Z>
                 </Vector3>
             </Data>
+        </Block>
+        <Block id="1" guid="315d7e31-3ac7-43c7-bdbf-63dea17f2cb5">
+            <Transform>
+                <Position x="-1" y="0" z="-0.5000001" />
+                <Rotation x="0" y="1" z="0" w="-5.960464E-08" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data>
+                <Integer key="bmt-version">1</Integer>
+                <Integer key="length">2</Integer>
+            </Data>
+        </Block>
+        <Block id="15" guid="52324fea-7a46-48e8-b86d-0a968fa891a4">
+            <Transform>
+                <Position x="-0.5000001" y="0" z="-2" />
+                <Rotation x="0" y="0.7071068" z="0" w="0.7071067" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data />
+        </Block>
+        <Block id="15" guid="b40bbc63-b7b1-460b-8676-0652c2d27637">
+            <Transform>
+                <Position x="0.4999998" y="0" z="2" />
+                <Rotation x="0" y="-0.7071068" z="0" w="0.7071067" />
+                <Scale x="1" y="1" z="1" />
+            </Transform>
+            <Data />
         </Block>
     </Blocks>
 </Machine>

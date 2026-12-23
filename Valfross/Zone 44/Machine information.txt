@@ -1,0 +1,13 @@
+--- [ENG] ------
+
+    Machine controls:
+    - K: extend the necessary pistons to rotate the lower disc
+    - J: extend the pistons of the middle disc
+    - H: extend the pistons of the upper disc
+
+--- [RUS] ------
+
+    Управление машиной:
+    - K: выдвинуть нужные поршни для поворота нижнего диска
+    - J: выдвинуть поршни среднего диска
+    - H: выдвинуть поршни верхнего диска
